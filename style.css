@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, black, aqua);
+  color: #0f0;
+  font-family: "Courier New", monospace;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+#score {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+canvas {
+  background-color: green;
+  border: 3px solid blue;
+  box-shadow: 0 0 20px black;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #f33;
+}
+
+.hidden {
+  display: none;
+}
